@@ -1,19 +1,18 @@
 # Hi, I'm S M Jobaer Alam 👋
 
-**Microsoft 365 Administrator · Azure Solutions Architect · Microsoft Security Specialist**
+### Microsoft 365 Administrator · Azure Solutions Architect · Microsoft Security Specialist
 
-I design, deploy and maintain Microsoft 365, Azure and security environments for businesses. With 16+ years in enterprise IT, including infrastructure across 37 branch locations, I focus on getting systems set up properly and keeping them secure and running.
+I design, deploy and maintain Microsoft 365, Azure and security environments for businesses. With 16+ years in enterprise IT, including infrastructure across 37 branch locations, I focus on setting systems up properly and keeping them secure and running.
 
-[![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](YOUR_UPWORK_PROFILE_URL)
+[![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~019254d8594a75ff82)
 
-🌐 Portfolio: [www.jobaeralam.com](https://www.jobaeralam.com)
-💼 LinkedIn: [linkedin.com/in/smjobaeralam](https://www.linkedin.com/in/smjobaeralam)
-🛠️ Free admin tools: [www.jobaeralam.com/tools](https://www.jobaeralam.com/tools)
-📍 Dhaka, Bangladesh (UTC+6), available in overlap with US, Canada, UK and EU hours
+🌐 [Website: www.jobaeralam.com](https://www.jobaeralam.com) &nbsp;·&nbsp; 💼 [LinkedIn: smjobaeralam](https://www.linkedin.com/in/smjobaeralam) &nbsp;·&nbsp; 🟢 [Upwork profile](https://www.upwork.com/freelancers/~019254d8594a75ff82) &nbsp;·&nbsp; 🛠️ [Free admin tools](https://www.jobaeralam.com/tools)
+
+📍 Dhaka, Bangladesh (UTC+6). I work in overlap with US, Canada, UK and EU business hours.
 
 ---
 
-## 🧰 Services
+## 🧰 What I do
 
 ### Microsoft 365 administration
 - Tenant setup and administration: users, licenses, groups, Exchange Online, SharePoint Online, Teams, OneDrive
@@ -40,6 +39,27 @@ I design, deploy and maintain Microsoft 365, Azure and security environments for
 
 ---
 
+## 📦 Popular projects
+
+| Project | Typical outcome |
+|---|---|
+| Google Workspace to Microsoft 365 migration | Mail, calendars and contacts moved with minimal downtime |
+| Microsoft 365 security audit and hardening | Prioritised findings, plus fixes for MFA, Conditional Access and admin access |
+| Email authentication fix (SPF, DKIM, DMARC) | Better deliverability and protection from spoofing |
+| Defender and Purview deployment | Endpoint, email and data protection configured and documented |
+| Azure App Service setup and review | Secure, monitored deployment with backup and cost controls |
+| Monthly Microsoft 365 / Azure maintenance | Ongoing administration, security reporting and support |
+
+## ⚙️ How I work
+
+1. **Discovery:** I review your current setup and goals.
+2. **Plan:** you get a clear scope, price and timeline before work starts.
+3. **Safe delivery:** I record settings before changes, test with a small pilot group, then roll out.
+4. **Handover:** documentation and a short walkthrough for your team.
+5. **Support:** follow-up after delivery.
+
+---
+
 ## 🎓 Certifications
 
 - Microsoft Certified: Cybersecurity Architect Expert (SC-100, SC-200, SC-300), 2026
@@ -59,11 +79,13 @@ I design, deploy and maintain Microsoft 365, Azure and security environments for
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 
-**Microsoft 365:** Exchange Online, SharePoint Online, Teams, OneDrive, Intune
-**Azure:** App Service, Virtual Network, Azure Firewall, Private Endpoints, Backup, Site Recovery
-**Security:** Defender XDR, Defender for Endpoint, Defender for Office 365, Purview DLP, Sentinel and KQL
-**Automation:** PowerShell, Microsoft Graph API, Bash
-**Infrastructure:** Windows Server, Active Directory, Hyper-V, VMware, Linux, FortiGate
+| Area | Tools |
+|---|---|
+| Microsoft 365 | Exchange Online, SharePoint Online, Teams, OneDrive, Intune |
+| Azure | App Service, Virtual Network, Azure Firewall, Private Endpoints, Backup, Site Recovery |
+| Security | Defender XDR, Defender for Endpoint, Defender for Office 365, Purview DLP, Sentinel and KQL |
+| Automation | PowerShell, Microsoft Graph API, Bash |
+| Infrastructure | Windows Server, Active Directory, Hyper-V, VMware, Linux, FortiGate |
 
 ## 📌 Selected work
 
@@ -75,27 +97,8 @@ I design, deploy and maintain Microsoft 365, Azure and security environments for
 
 ---
 
-## 📦 Popular projects
-
-| Project | Typical outcome |
-|---|---|
-| Google Workspace to Microsoft 365 migration | Mail, calendars and contacts moved with minimal downtime |
-| Microsoft 365 security audit and hardening | Prioritised findings, plus fixes for MFA, Conditional Access and admin access |
-| Email authentication fix (SPF, DKIM, DMARC) | Better deliverability and protection from spoofing |
-| Defender and Purview deployment | Endpoint, email and data protection configured and documented |
-| Azure App Service setup and review | Secure, monitored deployment with backup and cost controls |
-| Monthly Microsoft 365 / Azure maintenance | Ongoing administration, patching reviews and security reporting |
-
-## ⚙️ How I work
-
-1. **Discovery:** I review your current setup and goals.
-2. **Plan:** you get a clear scope, price and timeline before work starts.
-3. **Safe delivery:** I record settings before changes, test with a small pilot group, then roll out.
-4. **Handover:** documentation and a short walkthrough for your team.
-5. **Support:** follow-up after delivery.
-
 ## 🤝 Work with me
 
 I take fixed-scope projects and ongoing maintenance retainers. Contracts and payments go through Upwork for your protection.
 
-👉 **[Hire me on Upwork](YOUR_UPWORK_PROFILE_URL)** · [Portfolio](https://www.jobaeralam.com)
+👉 **[Hire me on Upwork](https://www.upwork.com/freelancers/~019254d8594a75ff82)** · [Portfolio](https://www.jobaeralam.com) · [LinkedIn](https://www.linkedin.com/in/smjobaeralam)
